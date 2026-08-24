@@ -13,13 +13,13 @@ NOTE TO SELF. Inline html style does not work on github. If you want it you'll h
       <br>
       My name's <strong>Fred</strong>,
       <br>
-      I'm a Computer/Network Engineering & Computer Science student from Australia. I've made bespoke irrigation water monitoring PCBs and firmware, musical flamethrowers, rocket launch systems and interned at Google, working on Google Maps Android. 
+      I'm a Computer/Network Engineering & Computer Science student from Australia. I've made bespoke water monitoring PCBs and firmware, musical flamethrowers, rocket launch systems and I've interned at Google, working on Google Maps for Android. 
       <br>
       <br>
       I love working with hardware and software, creating electronics and making cool things. Rockets are super fkn cool
       <br>
       <br>
-      <i>Use AI as a learning tool. That does not include getting it to write your code for you. You won't learn anything!</i>
+      I preach to <i>use AI as a learning tool.</i> That does not include getting it to write all your code for you. You won't learn anything!
       <br>
        <!---
   https://github.com/Ileriayo/markdown-badges
