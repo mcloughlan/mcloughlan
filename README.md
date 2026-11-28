@@ -19,7 +19,7 @@ NOTE TO SELF. Inline html style does not work on github. If you want it you'll h
       I love working with hardware and software, creating electronics and making cool things. Rockets are super fkn cool
       <br>
       <br>
-      I preach to <i>use AI as a learning tool.</i> That does not include getting it to write all your code for you. You won't learn anything!
+      Do not make slop :thumbsup:
       <br>
        <!---
   https://github.com/Ileriayo/markdown-badges
